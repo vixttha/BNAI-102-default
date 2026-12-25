@@ -1,0 +1,572 @@
+{
+  "approved_decisions": [],
+  "catalog": {
+    "compared_profiles": [
+      "C++",
+      "Cython",
+      "Rust"
+    ],
+    "inventory_labels": [
+      "Assembly",
+      "Batch",
+      "C",
+      "C#",
+      "C++",
+      "CUDA C++",
+      "Clojure",
+      "ClojureScript",
+      "Cython",
+      "D",
+      "Dart",
+      "Elixir",
+      "Erlang",
+      "F#",
+      "Fortran",
+      "GDScript",
+      "GLSL",
+      "Go",
+      "HLSL",
+      "Haskell",
+      "Haxe",
+      "ISPC",
+      "Java",
+      "JavaScript",
+      "Julia",
+      "Kotlin",
+      "Lua",
+      "Metal Shading Language",
+      "Nim",
+      "OCaml",
+      "OSL",
+      "Objective-C++",
+      "Odin",
+      "PHP",
+      "Perl",
+      "PowerShell",
+      "Python",
+      "R",
+      "Ruby",
+      "Rust",
+      "SQL",
+      "Scala",
+      "Shell",
+      "Solidity",
+      "Swift",
+      "SystemVerilog",
+      "TypeScript",
+      "VHDL",
+      "Visual Basic",
+      "WGSL",
+      "Zig"
+    ],
+    "profiles_outside_detected_roles": [
+      "C#",
+      "Go",
+      "Java",
+      "JavaScript",
+      "Kotlin",
+      "PHP",
+      "Python",
+      "Ruby",
+      "Swift",
+      "TypeScript"
+    ]
+  },
+  "ci_definitions": [],
+  "component_intelligence": {
+    "components": [
+      {
+        "boundary_basis": [
+          {
+            "evidence": {
+              "blob": "f328e4d9d04c31d0d70d16d21a07d1613be9d577",
+              "classification": "observed",
+              "locator": "inherited-language-sample",
+              "path": "src/main.rs",
+              "source_commit": "e06461074ceb68c80c33a5aa81c5b6d569f92249"
+            },
+            "goal": null,
+            "kind": "source-backed"
+          }
+        ],
+        "inherited_component": true,
+        "path": ".",
+        "roles": [
+          {
+            "classification": "inferred",
+            "evidence": {
+              "blob": "f328e4d9d04c31d0d70d16d21a07d1613be9d577",
+              "classification": "observed",
+              "locator": "inherited-role-signal",
+              "path": "src/main.rs",
+              "source_commit": "e06461074ceb68c80c33a5aa81c5b6d569f92249"
+            },
+            "goal": null,
+            "kind": "ecosystem",
+            "role": "native"
+          }
+        ],
+        "root_fallback": true,
+        "runtime_verified": false,
+        "status": "observed",
+        "technologies": [
+          {
+            "category": "data_format",
+            "dependency_scope": null,
+            "evidence": [
+              {
+                "blob": "5c81ae8e2938c44cfd68ceb024d815d6f3607b25",
+                "classification": "observed",
+                "declared_constraint": null,
+                "locator": "inherited-formats",
+                "path": "README.md",
+                "source_commit": "e06461074ceb68c80c33a5aa81c5b6d569f92249"
+              }
+            ],
+            "responsibility": "data-format",
+            "runtime_verified": false,
+            "technology_id": "format:markdown"
+          },
+          {
+            "category": "programming_language",
+            "dependency_scope": null,
+            "evidence": [
+              {
+                "blob": "f328e4d9d04c31d0d70d16d21a07d1613be9d577",
+                "classification": "observed",
+                "declared_constraint": null,
+                "locator": "inherited-languages",
+                "path": "src/main.rs",
+                "source_commit": "e06461074ceb68c80c33a5aa81c5b6d569f92249"
+              }
+            ],
+            "responsibility": "source-language",
+            "runtime_verified": false,
+            "technology_id": "language:rust"
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "association_units": 14,
+      "discovery": [
+        {
+          "category": "programming_language",
+          "detectors": [
+            "inventory"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "framework",
+          "detectors": [
+            "python",
+            "javascript",
+            "rust",
+            "go"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "runtime",
+          "detectors": [
+            "python",
+            "javascript",
+            "rust",
+            "go"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "library",
+          "detectors": [
+            "python",
+            "javascript",
+            "rust",
+            "go"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "database",
+          "detectors": [],
+          "status": "reserved"
+        },
+        {
+          "category": "application_engine",
+          "detectors": [
+            "godot",
+            "unity",
+            "blender"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "data_format",
+          "detectors": [
+            "inventory"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "build_system",
+          "detectors": [
+            "manifest",
+            "python",
+            "javascript",
+            "rust",
+            "go",
+            "tooling"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "communication_protocol",
+          "detectors": [],
+          "status": "reserved"
+        },
+        {
+          "category": "development_tooling",
+          "detectors": [
+            "python",
+            "javascript",
+            "rust",
+            "go",
+            "ci",
+            "tooling"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "deployment_technology",
+          "detectors": [
+            "tooling"
+          ],
+          "status": "supported"
+        }
+      ],
+      "limited": false,
+      "status": "partial"
+    },
+    "diagnostics": [
+      {
+        "code": "unresolved-functional-responsibility",
+        "path": ".",
+        "role": null
+      }
+    ],
+    "limitations": [
+      "Static source and declared goals only; no runtime dependency, communication, compatibility or actual use verified.",
+      "Inherited component ownership is a path convention, not a verified architectural boundary; goal roots may influence ownership.",
+      "Shared identities and containment are static associations, not dependency edges.",
+      "Unknown or unsupported responsibilities remain unresolved; partial coverage is not evidence of absence.",
+      "New output omits unsafe paths and arbitrary goal text; inspect the inherited goal record for its requirement.",
+      "Limits: 2048 profiles, 16384 architecture association units (including evidence and index memberships), 2048 diagnostics."
+    ],
+    "relationships": [
+      {
+        "association": {
+          "component": ".",
+          "dependency_scope": null,
+          "technology_id": "format:markdown"
+        },
+        "kind": "technology-association"
+      },
+      {
+        "association": {
+          "component": ".",
+          "dependency_scope": null,
+          "technology_id": "language:rust"
+        },
+        "kind": "technology-association"
+      },
+      {
+        "association": {
+          "component": ".",
+          "dependency_scope": null,
+          "technology_id": "language:rust"
+        },
+        "classification": "inferred",
+        "evidence": {
+          "blob": "f328e4d9d04c31d0d70d16d21a07d1613be9d577",
+          "classification": "observed",
+          "declared_constraint": null,
+          "locator": "inherited-languages",
+          "path": "src/main.rs",
+          "source_commit": "e06461074ceb68c80c33a5aa81c5b6d569f92249"
+        },
+        "kind": "role-association",
+        "role": "native",
+        "rule": "source-language-role-signal"
+      }
+    ],
+    "schema_version": 1,
+    "shared_technologies": []
+  },
+  "components": [
+    {
+      "language_samples": {
+        "Rust": "src/main.rs"
+      },
+      "languages": {
+        "Rust": 1
+      },
+      "manifests": [],
+      "path": ".",
+      "roles": {
+        "native": [
+          "src/main.rs"
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "README.md": {
+      "blob": "5c81ae8e2938c44cfd68ceb024d815d6f3607b25",
+      "path": "README.md",
+      "url": "https://github.com/vixttha/BNAI-102-default/blob/e06461074ceb68c80c33a5aa81c5b6d569f92249/README.md"
+    },
+    "src/main.rs": {
+      "blob": "f328e4d9d04c31d0d70d16d21a07d1613be9d577",
+      "path": "src/main.rs",
+      "url": "https://github.com/vixttha/BNAI-102-default/blob/e06461074ceb68c80c33a5aa81c5b6d569f92249/src/main.rs"
+    }
+  },
+  "goals": [],
+  "inventory": {
+    "assets": [],
+    "formats": {
+      "Markdown": [
+        "README.md"
+      ]
+    },
+    "generated": [],
+    "languages": {
+      "Rust": [
+        "src/main.rs"
+      ]
+    },
+    "review_paths": [],
+    "vendored": []
+  },
+  "package_version": "v0.0.3.4",
+  "project": "BNAI-102-default",
+  "recommendations": [
+    {
+      "benefit": "Cargo provides a standard build and package workflow for native tools and libraries.",
+      "component": ".",
+      "cost": "Native interop adds ABI, packaging and platform testing work. End-to-end speedup depends on the measured workload.",
+      "evidence_fingerprint": "244510bc99029094f2e14856788889f965f56a03197d79d49d088fc431f684b0",
+      "evidence_paths": [
+        "src/main.rs"
+      ],
+      "goal": null,
+      "language": "Rust",
+      "primary_sources": [
+        "https://doc.rust-lang.org/cargo/reference/manifest.html"
+      ],
+      "reason": "Present in this component and a fit for the detected or stated role. An alternative should solve a specific constraint.",
+      "role": "native",
+      "verdict": "keep"
+    },
+    {
+      "benefit": "Can integrate existing native libraries through a compiled toolchain.",
+      "component": ".",
+      "cost": "Native builds, memory ownership and platform-specific distribution add maintenance.",
+      "evidence_fingerprint": "862ee9ffea52aa847b378706657aac574fc8f1bdaa999ff19619a12b811014b9",
+      "evidence_paths": [
+        "src/main.rs"
+      ],
+      "goal": null,
+      "language": "C++",
+      "primary_sources": [
+        "https://cmake.org/cmake/help/latest/guide/tutorial/index.html"
+      ],
+      "reason": "Profile the end-to-end workload and verify packaging on supported platforms before adopting a native toolchain.",
+      "role": "native",
+      "verdict": "defer"
+    },
+    {
+      "benefit": "Can compile a narrow Python-compatible kernel with optional static types.",
+      "component": ".",
+      "cost": "Adds compiled artifacts and platform-specific distribution. Profile before adopting.",
+      "evidence_fingerprint": "836eac0a2edb72e5c491ab19c954ff4592acc519bc7ebbdd7e6a2b7cb1918b5a",
+      "evidence_paths": [
+        "src/main.rs"
+      ],
+      "goal": null,
+      "language": "Cython",
+      "primary_sources": [
+        "https://docs.cython.org/en/latest/src/quickstart/overview.html"
+      ],
+      "reason": "Profile the end-to-end workload and verify packaging on supported platforms before adopting a native toolchain.",
+      "role": "native",
+      "verdict": "defer"
+    }
+  ],
+  "refresh": {
+    "changed_paths": [],
+    "previous_commit": null,
+    "recommendations_for_review": [],
+    "state": "initial"
+  },
+  "schema_version": 3,
+  "source_commit": "e06461074ceb68c80c33a5aa81c5b6d569f92249",
+  "source_ref": "e06461074ceb68c80c33a5aa81c5b6d569f92249",
+  "source_repository": "vixttha/BNAI-102-default",
+  "technology_discovery": {
+    "coverage": [
+      {
+        "category": "programming_language",
+        "detectors": [
+          "inventory"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "framework",
+        "detectors": [
+          "python",
+          "javascript",
+          "rust",
+          "go"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "runtime",
+        "detectors": [
+          "python",
+          "javascript",
+          "rust",
+          "go"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "library",
+        "detectors": [
+          "python",
+          "javascript",
+          "rust",
+          "go"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "database",
+        "detectors": [],
+        "status": "reserved"
+      },
+      {
+        "category": "application_engine",
+        "detectors": [
+          "godot",
+          "unity",
+          "blender"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "data_format",
+        "detectors": [
+          "inventory"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "build_system",
+        "detectors": [
+          "manifest",
+          "python",
+          "javascript",
+          "rust",
+          "go",
+          "tooling"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "communication_protocol",
+        "detectors": [],
+        "status": "reserved"
+      },
+      {
+        "category": "development_tooling",
+        "detectors": [
+          "python",
+          "javascript",
+          "rust",
+          "go",
+          "ci",
+          "tooling"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "deployment_technology",
+        "detectors": [
+          "tooling"
+        ],
+        "status": "supported"
+      }
+    ],
+    "diagnostics": [],
+    "limitations": [
+      "Static pinned source signals only; runtime and installed versions unknown.",
+      "Direct supported declarations only; no transitive or lockfile resolution.",
+      "Unmatched packages have unknown classification; reserved categories have no detectors.",
+      "Inherited ownership and component conventions are bounded; presence is not proof of use.",
+      "Names and version constraints use bounded grammar; do not place secrets in names or paths.",
+      "Limits: 256 KiB per manifest, 32 levels, 16384 nodes, 2048 manifests, 16384 observations, 2048 diagnostics."
+    ],
+    "schema_version": 1,
+    "technologies": [
+      {
+        "category": "data_format",
+        "component": ".",
+        "dependency_scope": null,
+        "ecosystem": null,
+        "evidence": [
+          {
+            "blob": "5c81ae8e2938c44cfd68ceb024d815d6f3607b25",
+            "classification": "observed",
+            "declared_constraint": null,
+            "locator": "inherited-formats",
+            "path": "README.md",
+            "source_commit": "e06461074ceb68c80c33a5aa81c5b6d569f92249"
+          }
+        ],
+        "installed_version": null,
+        "name": "Markdown",
+        "runtime_verified": false,
+        "runtime_version": null,
+        "technology_id": "format:markdown"
+      },
+      {
+        "category": "programming_language",
+        "component": ".",
+        "dependency_scope": null,
+        "ecosystem": null,
+        "evidence": [
+          {
+            "blob": "f328e4d9d04c31d0d70d16d21a07d1613be9d577",
+            "classification": "observed",
+            "declared_constraint": null,
+            "locator": "inherited-languages",
+            "path": "src/main.rs",
+            "source_commit": "e06461074ceb68c80c33a5aa81c5b6d569f92249"
+          }
+        ],
+        "installed_version": null,
+        "name": "Rust",
+        "runtime_verified": false,
+        "runtime_version": null,
+        "technology_id": "language:rust"
+      }
+    ]
+  },
+  "template_version": "v0.0.3",
+  "tooling": [],
+  "tracked_entries": 2
+}
